@@ -21,12 +21,8 @@ En este repositorio se detallan los desarrollos técnicos y el análisis experim
 
 ---
 
-## 📁 Estructura de la Suite
-
 * **`/informed-search`**: Implementación de A* y comparativa de heurísticas (Manhattan vs Misplaced Tiles).
 * **`/uninformed-search`**: Motores BFS/DFS e Iterative Deepening para resolución de puzzles lógicos.
 * **`/local-search`**: Algoritmos de búsqueda local (N-Reinas) y árboles de juego (Poda Alfa-Beta).
 
----
-Enrique - Ingeniero de IA & ML  
-[GitHub](https://github.com/enriqgrs)
+
